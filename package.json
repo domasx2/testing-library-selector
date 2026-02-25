@@ -5,10 +5,7 @@
   "main": "build/main/index.js",
   "typings": "build/main/index.d.ts",
   "module": "build/module/index.js",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/calm/testing-library-selector-18.git"
-  },
+  "repository": "https://github.com/calm/testing-library-selector-18",
   "license": "MIT",
   "keywords": [],
   "scripts": {
